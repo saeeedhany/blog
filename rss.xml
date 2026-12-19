@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Saeed ✰ / blog</title>
+    <link>https://blog.saeed.cool/</link>
+    <description>Systems, C, the machine on my desk, and what I learn on the way.</description>
+    <item>
+      <title>The Second Machine</title>
+      <link>https://blog.saeed.cool/second-machine/</link>
+      <guid>https://blog.saeed.cool/second-machine/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>An old laptop that never turns off now blocks ads for every device I own, gives me a private network that follows me, runs the small backend behind this website, tells my phone when something is wrong, and shows all of it on one page that looks like my desktop.</description>
+    </item>
+    <item>
+      <title>هروباً من المسؤولية وصولاً للخطة التاسعة البديلة</title>
+      <link>https://blog.saeed.cool/plan9/</link>
+      <guid>https://blog.saeed.cool/plan9/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>خوض سطحي ومجرد تماماً من أي تعقيد بتكلم فيه بكل سفسطة وعدم اكتراث عن مسألة تاريخية بتخص مشروع بحثي يُدعى Plan9، بهدف الهروب من بعض المسؤوليات الشخصية الأكثر أهمية وكدة.</description>
+    </item>
+    <item>
+      <title>كُرْه بلا طائل : النظام التعليمي وسنينه</title>
+      <link>https://blog.saeed.cool/the-last-of-us/</link>
+      <guid>https://blog.saeed.cool/the-last-of-us/</guid>
+      <pubDate>Sun, 07 Jun 2026 00:00:00 GMT</pubDate>
+      <description>بوست بتكلم فيه بسلبيه عن تجربتي الشخصيه فى خلال ستاشر سنه إدعاء تعلم</description>
+    </item>
+    <item>
+      <title>Understanding Computer Monitors: A Comprehensive Guide</title>
+      <link>https://blog.saeed.cool/around-the-monitors/</link>
+      <guid>https://blog.saeed.cool/around-the-monitors/</guid>
+      <pubDate>Fri, 05 Jun 2026 00:00:00 GMT</pubDate>
+      <description>A practical guide to computer monitors, covering the technologies and specifications that shape the viewing experience.</description>
+    </item>
+    <item>
+      <title>The Click, The Clack, and The Choice: A Deep Dive into Keyboards</title>
+      <link>https://blog.saeed.cool/around-the-keyboards/</link>
+      <guid>https://blog.saeed.cool/around-the-keyboards/</guid>
+      <pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate>
+      <description>A personal conversation about what really matters when choosing a keyboard, from layouts and sizes to the history and feel of the perfect switch.</description>
+    </item>
+    <item>
+      <title>From an Ironing Table to My Own Desk</title>
+      <link>https://blog.saeed.cool/ironing-table/</link>
+      <guid>https://blog.saeed.cool/ironing-table/</guid>
+      <pubDate>Sat, 11 Apr 2026 00:00:00 GMT</pubDate>
+      <description>This is not just a desk story. It's about growth, patience, and the journey from having almost nothing to finally building something that feels truly mine.</description>
+    </item>
+    <item>
+      <title>تعليق على ڤيديو : السعي المستميت للمعرفه الصوريه.</title>
+      <link>https://blog.saeed.cool/comment-on-gcc-the-tail/</link>
+      <guid>https://blog.saeed.cool/comment-on-gcc-the-tail/</guid>
+      <pubDate>Fri, 02 May 2025 00:00:00 GMT</pubDate>
+      <description>تأمل في علاقتنا بالمعرفة، وكيف تُشكّل البيئة والتربية والتعليم نظرتنا لما يستحق أن نتعلّمه،</description>
+    </item>
+    <item>
+      <title>سرد كتابي لڤيديو: رأي الأستاذ أحمد الحسيني فى التعليم</title>
+      <link>https://blog.saeed.cool/comment-on-ahmeds-video/</link>
+      <guid>https://blog.saeed.cool/comment-on-ahmeds-video/</guid>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 GMT</pubDate>
+      <description>سرد كتابي تعليقي عن ڤيديو مجمع لأحمد الحسيني يتكلم عن التعليم</description>
+    </item>
+  </channel>
+</rss>
